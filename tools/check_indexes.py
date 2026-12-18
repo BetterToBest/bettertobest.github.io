@@ -5,8 +5,8 @@ Reports, for ai-index.json, research-index.json, llms.txt and sitemap.xml, which
 mention and which Hub URLs they name that no longer exist. Exit 1 only with --strict."""
 import glob, os, re, sys
 hub = sys.argv[1]; strict = "--strict" in sys.argv
-skip = ("google", "404")
-pages = sorted(os.path.basename(p) for p in glob.glob(hub + "/*.html") if not any(s in p for s in skip))
+skip = ("google", "404", "index.html")
+pages = sorted(os.path.basename(p) for p in glob.glob(hub + "/*.html") if not any(s in p for s in skip) and "<title>Moved:" not in open(p, encoding="utf-8").read())
 here = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 bad = 0
 for f in ["ai-index.json", "research-index.json", "llms.txt", "sitemap.xml"]:
