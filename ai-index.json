@@ -13,7 +13,7 @@
     "languages": [
       "en-US"
     ],
-    "last_updated": "2026-11-23"
+    "last_updated": "2026-12-18"
   },
   "author_profile": {
     "name": "Duke Johnson",
@@ -200,7 +200,13 @@
       "class": "UmbrellaConcept",
       "abbreviation": "OEIAS",
       "description": "Umbrella name for the framework's five architectures taken together, with X-cents: CCO, PTF, PTH, SZH and CIP. A name only: it adds no mechanism and no result.",
-      "related_concepts": ["CCO", "PTF", "PTH", "SZH", "CIP"],
+      "related_concepts": [
+        "CCO",
+        "PTF",
+        "PTH",
+        "SZH",
+        "CIP"
+      ],
       "id": "https://bettertobest.github.io/research-hub/wiki/glossary.html#oeias"
     },
     "basic_units": {
@@ -318,7 +324,14 @@
       ],
       "focus": "Whether earlier US policy eras (1947-1972, 1973-1983, 1984-2007) were steadier than 2008-2025, from the published record and from the Compassionism Simulation, with and without the programme. The record is mixed; the opt-in design's effect keeps its direction in every era (120 of 120 cells), and the full-coverage design's in 107 of 120, because it lengthens recovery from an income shock in 1973-1983.",
       "data_source": "https://bettertobest.github.io/research-hub/data/s75-us-eras.json",
-      "keywords": ["US economic history", "macroeconomic stability", "effective tax rates", "hospital ownership", "monetary policy rule", "basket poverty"],
+      "keywords": [
+        "US economic history",
+        "macroeconomic stability",
+        "effective tax rates",
+        "hospital ownership",
+        "monetary policy rule",
+        "basket poverty"
+      ],
       "date_published": "2026-11-16"
     },
     {
@@ -326,11 +339,28 @@
       "title": "Money, Metals and Wages in the US, 1792-2025",
       "path": "https://bettertobest.github.io/research-hub/us-money-history.html",
       "type": "DescriptiveHistory",
-      "methods": ["Opened external sources (MeasuringWorth, Census, NCES, US Department of Labor, Statutes at Large; FRED, World Bank, OMB, BEA, New York Fed, IRS, BLS; ICIJ, ITEP, CFTC, FBI IC3, Pew, Medill; court opinions and news reports)", "Derived calculations (tools/build_s87_money.py, tools/build_s87_part2.py)"],
+      "methods": [
+        "Opened external sources (MeasuringWorth, Census, NCES, US Department of Labor, Statutes at Large; FRED, World Bank, OMB, BEA, New York Fed, IRS, BLS; ICIJ, ITEP, CFTC, FBI IC3, Pew, Medill; court opinions and news reports)",
+        "Derived calculations (tools/build_s87_money.py, tools/build_s87_part2.py)"
+      ],
       "focus": "Gold and silver prices since 1791 and the laws that changed the dollar; prices in dollars, ounces of metal and hours at the federal minimum wage; the minimum wage in silver since 1938; Bitcoin against gold, shares and the dollar, Silk Road, FTX and meme coins; the Panama Papers, profit shifting and federal corporate income tax since 1934; college costs, student debt and the bankruptcy rules for student loans; media ownership; other changes since the 1960s. Descriptive only; no simulation figure; Compassionism does not propose metal-backed money.",
       "data_source": "https://bettertobest.github.io/research-hub/data/s87-money-history.json",
-      "keywords": ["US monetary history", "gold standard", "silver coinage", "Executive Order 6102", "minimum wage", "purchasing power", "Bitcoin", "Panama Papers", "corporate income tax", "student loans", "media ownership"],
-      "data_sources_more": ["https://bettertobest.github.io/research-hub/data/s87-part2.json"],
+      "keywords": [
+        "US monetary history",
+        "gold standard",
+        "silver coinage",
+        "Executive Order 6102",
+        "minimum wage",
+        "purchasing power",
+        "Bitcoin",
+        "Panama Papers",
+        "corporate income tax",
+        "student loans",
+        "media ownership"
+      ],
+      "data_sources_more": [
+        "https://bettertobest.github.io/research-hub/data/s87-part2.json"
+      ],
       "date_published": "2026-11-17",
       "date_modified": "2026-11-18"
     },
@@ -461,6 +491,118 @@
         "sensitivity analysis",
         "BLEI"
       ]
+    },
+    {
+      "id": "comedy",
+      "title": "A Political Comedy",
+      "path": "https://bettertobest.github.io/research-hub/comedy.html",
+      "type": "ResearchPage",
+      "description": "Satire on the record. Compassionism / Better To Best Research Hub, run through a comedy filter."
+    },
+    {
+      "id": "community-monetary-development",
+      "title": "Community-Based Monetary Innovation for Development",
+      "path": "https://bettertobest.github.io/research-hub/community-monetary-development.html",
+      "type": "ResearchPaper",
+      "description": "Development economics framework using community-based monetary innovation; under its assumed transition rates, poverty converges toward 11.8% (7.4% with PTF integration). Illustrative net present value of about $2,046 per beneficiary under assumed benefits, compared with traditional aid approaches in emerging economies."
+    },
+    {
+      "id": "corporate-transformation",
+      "title": "Corporate Transformation Under CCO-PTF Integration",
+      "path": "https://bettertobest.github.io/research-hub/corporate-transformation.html",
+      "type": "ResearchPaper",
+      "description": "Examines corporate structure transformation following CCO-PTF integration and Federal Reserve mandate reform. Key findings: 25-hour workweeks with CCO supplementation maintain productivity while reducing overhead 35-50%. Proposes shifting the Fed mandate to a human flourishing orientation enabling full transition from fractional to full creative reserve economics."
+    },
+    {
+      "id": "corrections",
+      "title": "Corrections Log",
+      "path": "https://bettertobest.github.io/research-hub/corrections.html",
+      "type": "ResearchPage",
+      "description": "Every figure or statement the Research Hub has corrected, relabelled or removed since Hub v1, with the reason and the page it applies to."
+    },
+    {
+      "id": "cultural-value-integration",
+      "title": "Cultural Value Integration in Economic Systems",
+      "path": "https://bettertobest.github.io/research-hub/cultural-value-integration.html",
+      "type": "ResearchPaper",
+      "description": "The CCO Framework as the first currency system explicitly backed by"
+    },
+    {
+      "id": "democratic-governance-pth",
+      "title": "Democratic Governance in Public Trust Housing Systems",
+      "path": "https://bettertobest.github.io/research-hub/democratic-governance-pth.html",
+      "type": "ResearchPaper",
+      "description": "Comprehensive analysis of democratic governance mechanisms that prevent power concentration in collective economic systems, with specific focus on Public Trust Housing applications. Examines quadratic voting, liquid democracy, and lessons from successful cooperative enterprises including Mondragon Corporation and community land trusts."
+    },
+    {
+      "id": "drug-policy-reform",
+      "title": "Drug Policy Reform and Integrated Community Support Systems",
+      "path": "https://bettertobest.github.io/research-hub/drug-policy-reform.html",
+      "type": "ResearchPaper",
+      "description": "A cost-benefit framework comparing drug prohibition with regulatory alternatives over 2- to 50-year horizons, using the paper"
+    },
+    {
+      "id": "integrated-digital-governance",
+      "title": "Integrated Digital Governance and Creative Currency Systems",
+      "path": "https://bettertobest.github.io/research-hub/integrated-digital-governance.html",
+      "type": "ResearchPaper",
+      "description": "Comprehensive framework for government integration of four interconnected social innovations: CCO, PTF, CIP, and SZH. Analyzes synergistic implementation requirements and proposes staged integration pathways achieving significant improvements in economic stability, democratic engagement, and social cohesion."
+    },
+    {
+      "id": "integrated-implementation-roadmap",
+      "title": "Integrated Implementation Roadmap: CCO-PTF-CIP-SZH Framework",
+      "path": "https://bettertobest.github.io/research-hub/integrated-implementation-roadmap.html",
+      "type": "ResearchPage",
+      "description": "A comprehensive 7-phase, 7-year implementation roadmap for the integrated Creative Currency Octaves (CCO), Public Trust Foundations (PTF), Citizens Internet Portal (CIP), and Social Zone Harmonization (SZH) framework. Includes legislative package, technology architecture, environmental impact, and crisis response protocols."
+    },
+    {
+      "id": "optimal-transfer-design",
+      "title": "Optimal Transfer Design in Post-Scarcity Economies",
+      "path": "https://bettertobest.github.io/research-hub/optimal-transfer-design.html",
+      "type": "ResearchPaper",
+      "description": "Integrated welfare framework combining Creative Currency Octaves with dual-tier incentive mechanisms and Public Trust Foundations, addressing work disincentive effects, welfare cliffs, and administrative inefficiency while achieving comprehensive poverty elimination."
+    },
+    {
+      "id": "pth-government-integration",
+      "title": "PTH Government Integration Pathways and Policy Framework",
+      "path": "https://bettertobest.github.io/research-hub/pth-government-integration.html",
+      "type": "ResearchPaper",
+      "description": "Analysis of government investment scenarios for PTH implementation, from pilot programs ($50B) to revolutionary transformation ($500B). Financial architecture demonstrating 50% market penetration achievable within 5-19 years through public-private coordination."
+    },
+    {
+      "id": "pth-independent-financing",
+      "title": "PTH Independent Financing Models and Implementation Strategies",
+      "path": "https://bettertobest.github.io/research-hub/pth-independent-financing.html",
+      "type": "ResearchPaper",
+      "description": "Examines government-independent financing models for PTH implementation, including the avalanche method for collective mortgage payoff, and the paper"
+    },
+    {
+      "id": "public-trust-financial",
+      "title": "Public Trust Financial Mechanisms and Community Wealth Building",
+      "path": "https://bettertobest.github.io/research-hub/public-trust-financial.html",
+      "type": "ResearchPaper",
+      "description": "Financial architecture for PTH systems demonstrating 50% market penetration achievable within 5-19 years through active investment models versus 18-142 years for passive approaches."
+    },
+    {
+      "id": "referendum",
+      "title": "Citizens' Referendum for Systemic Governance Reform",
+      "path": "https://bettertobest.github.io/research-hub/referendum.html",
+      "type": "ResearchPage",
+      "description": "A nationwide special vote on the architecture of democracy. Read the full referendum text grounded in the Citizens Internet Portal and Compassionism research framework. Sign at Change.org/BetterToBest."
+    },
+    {
+      "id": "risk-mitigation-framework",
+      "title": "Risk Mitigation Framework for Alternative Economic Systems",
+      "path": "https://bettertobest.github.io/research-hub/risk-mitigation-framework.html",
+      "type": "ResearchPaper",
+      "description": "Comprehensive risk identification, prevention mechanisms, and response protocols for integrated Creative Currency Octaves, Public Trust Foundations, Citizens Internet Portal, and Social Zone Harmonization implementation. Addresses fraud prevention, elite capture, system manipulation, interpersonal financial abuse, crisis response, and privacy protection."
+    },
+    {
+      "id": "universal-implementation-framework",
+      "title": "Universal Implementation Framework for Human Thriving: Adaptive Pathways for CCO-PTF-CIP-SZH Integration Across Diverse National Contexts",
+      "path": "https://bettertobest.github.io/research-hub/universal-implementation-framework.html",
+      "type": "ResearchPage",
+      "description": "Comprehensive implementation framework for CCO, PTF, CIP, and SZH adaptable to any nation. Demonstrates how crisis moments can accelerate transformation to achieve human thriving within 2-7 years."
     }
   ],
   "technical_endpoints": {
