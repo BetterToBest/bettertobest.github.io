@@ -30,8 +30,8 @@
     "attribution_note": "Claude is credited as a co-author because the work relied on substantive AI-assisted intellectual development and drafting support."
   },
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "dateModified": "2026-12-18",
-  "numberOfItems": 30,
+  "dateModified": "2026-12-19",
+  "numberOfItems": 31,
   "keywords": [
     "Creative Currency Octaves",
     "Public Trust Housing",
@@ -780,6 +780,12 @@
       "name": "Creative Currency Octaves & Compassionism Framework | Executive Summary & Research Index",
       "url": "https://bettertobest.github.io/research-hub/research-summary.html",
       "description": "Executive summary and central navigation hub for the Better To Best Research Hub — featuring Creative Currency Octaves (CCO), Public Trust Housing (PTH), Public Trust Foundations (PTF), Social Zone Harmonization (SZH), the Citizens Internet Portal (CIP), and the Basic Living Economic Index (BLEI): a comprehensive Compassionist framework for poverty elimination and democratic governance."
+    },
+    {
+      "@type": "WebPage",
+      "name": "Publications",
+      "url": "https://bettertobest.github.io/research-hub/publications.html",
+      "description": "Duke Johnson"
     }
   ]
 }
