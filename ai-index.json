@@ -13,7 +13,7 @@
     "languages": [
       "en-US"
     ],
-    "last_updated": "2026-12-18"
+    "last_updated": "2026-12-19"
   },
   "author_profile": {
     "name": "Duke Johnson",
@@ -603,6 +603,13 @@
       "path": "https://bettertobest.github.io/research-hub/universal-implementation-framework.html",
       "type": "ResearchPage",
       "description": "Comprehensive implementation framework for CCO, PTF, CIP, and SZH adaptable to any nation. Demonstrates how crisis moments can accelerate transformation to achieve human thriving within 2-7 years."
+    },
+    {
+      "id": "publications",
+      "title": "Publications",
+      "path": "https://bettertobest.github.io/research-hub/publications.html",
+      "type": "ResearchPage",
+      "description": "Duke Johnson"
     }
   ],
   "technical_endpoints": {
