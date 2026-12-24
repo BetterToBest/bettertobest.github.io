@@ -290,11 +290,12 @@
       "path": "https://bettertobest.github.io/research-hub/economic-modeling-simulation.html",
       "type": "TechnicalValidation",
       "methods": [
-        "Monte Carlo",
-        "Agent-Based Modeling"
+        "Paired simulation runs, preregistered",
+        "Dynamic microsimulation"
       ],
       "data_source": "https://bettertobest.github.io/compassionism-simulation/",
       "data_source_version": "5.9.23",
+      "focus": "What the Compassionism Simulation finds for the full-coverage and opt-in designs against no program and against a basic income and negative income tax of the same cost, what each of the five parts adds, and which assumptions the results rest on. At the same total cost neither design is better overall than cash.",
       "defines": [
         "cco"
       ]
