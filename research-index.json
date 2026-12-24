@@ -83,7 +83,7 @@
     {
       "@type": "Thing",
       "name": "Citizens Internet Portal",
-      "description": "Distributed democratic governance platform achieving structural incorruptibility",
+      "description": "Distributed democratic governance platform designed toward structural incorruptibility",
       "additionalType": "DigitalGovernanceInfrastructure"
     },
     {
@@ -535,7 +535,7 @@
         "Structural Incorruptibility",
         "Judicial Guard"
       ],
-      "abstract": "Proposes the Citizens Internet Portal as a comprehensive solution to the corruption paradox through distributed architecture, the Judicial Guard concept, and integration with CCO-PTF-SZH to make corruption structurally impossible, economically irrational, and technically infeasible.",
+      "abstract": "Proposes the Citizens Internet Portal, designed toward structural incorruptibility through distributed architecture, the Judicial Guard concept and integration with CCO-PTF-SZH. Treats incorruptibility as a design goal, reviews the evidence for each part and says what a pilot must measure. Revised Dec 24, 2026: the earlier 85-97% reduction was assumed, not measured, and is withdrawn as a result.",
       "encoding": {
         "@type": "MediaObject",
         "encodingFormat": "application/pdf",
