@@ -379,6 +379,7 @@
       "title": "Citizens Internet Portal: Structural Incorruptibility Through Distributed Democratic Architecture",
       "path": "https://bettertobest.github.io/research-hub/citizens-internet-portal.html",
       "type": "GovernanceFramework",
+      "description": "Proposes the Citizens Internet Portal, designed toward structural incorruptibility through distributed architecture, the Judicial Guard concept and integration with CCO-PTF-SZH. Treats incorruptibility as a design goal, reviews the evidence for each part and says what a pilot must measure. Revised Dec 24, 2026: the earlier 85-97% reduction was assumed, not measured, and is withdrawn as a result.",
       "defines": [
         "cip",
         "cco",
