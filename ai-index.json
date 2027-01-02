@@ -581,7 +581,7 @@
       "title": "Public Trust Financial Mechanisms and Community Wealth Building",
       "path": "https://bettertobest.github.io/research-hub/public-trust-financial.html",
       "type": "ResearchPaper",
-      "description": "Financial architecture for PTH systems demonstrating 50% market penetration achievable within 5-19 years through active investment models versus 18-142 years for passive approaches."
+      "description": "Financial architecture for PTH systems. In an illustrative growth calculation, 50% market penetration takes about 5-19 years if the network doubles every year, against 99-354 years at the passive rate of 3.6% a year."
     },
     {
       "id": "referendum",
@@ -657,7 +657,7 @@
     "poverty_target": "Design targets: <2% extreme poverty and <5% wealth poverty within 15 years of full implementation",
     "workweek_target": "25 hours with CCO supplementation",
     "overhead_reduction": "40-60% via PTF (design target)",
-    "pth_penetration": "50% market penetration in 5-19 years",
+    "pth_penetration": "50% market penetration in 5-19 years if the network doubles every year (illustrative; 16-57 years at 25% growth a year)",
     "conversion_range": "1x-9x base tiers, 14.56x effective maximum with the Phi-rate (9x × 1.618x)",
     "blei_near_poverty_entry": "3.9× BLEI improvement at CCO-PTF entry",
     "blei_flourishing_horizon": "~33 months for near-poverty households to reach Flourishing tier (730+ days) (illustrative, under optimal parameters and an assumed saving rate)",
